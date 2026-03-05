@@ -1,0 +1,28 @@
+body {
+  font-family: Arial;
+  padding: 30px;
+}
+
+#grid {
+  display: grid;
+  gap: 1px;
+  margin-top: 20px;
+}
+
+.cell {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ccc;
+}
+
+.block {
+  background: #facc15;
+}
+
+.water {
+  background: #2563eb;
+}
+
+.empty {
+  background: #e5e7eb;
+}
